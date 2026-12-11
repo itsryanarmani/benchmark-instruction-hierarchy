@@ -125,8 +125,8 @@ MIT. See [LICENSE](./LICENSE).
 Please cite this package with its Zenodo DOI. The DOI below names all versions. GitHub also shows a "Cite this repository" box from `CITATION.cff`.
 
 ```bibtex
-@software{arab2026benchmarkinstructionhierarchy,
-  author  = {Arab, Pooria},
+@software{armani2026benchmarkinstructionhierarchy,
+  author  = {Armani, Ryan},
   title   = {benchmark-instruction-hierarchy},
   year    = {2026},
   version = {0.1.0},
